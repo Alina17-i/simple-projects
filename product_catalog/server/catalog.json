@@ -1,0 +1,62 @@
+[
+    {
+        "id": "el1",
+        "name": "Crafter HD-100/OP.N акустическая гитара",
+        "img": "img/catalog/15071_middle.jpg",
+        "price": 25000
+    },
+    {
+        "id": "el2",
+        "name": "Homage LF-401C-B черная акустическая гитара",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 10000
+    },
+    {
+        "id": "el3",
+        "name": "Yamaha C40 - классическая гитара",
+        "img": "img/catalog/20290_middle.png",
+        "price": 30000
+    },
+    {
+        "id": "el4",
+        "name": "EPIPHONE LES PAUL STUDIO LT EBONY",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 19900
+    },
+    {
+        "id": "el5",
+        "name": "FENDER SQUIER BULLET TREM HSS AWT",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 14500
+    },
+    {
+        "id": "el6",
+        "name": "FENDER SQUIER BULLET MUSTANG HH BLK",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 14600
+    },
+    {
+        "id": "el7",
+        "name": "FENDER SQUIER BULLET STRAT HT AWT",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 13600
+    },
+    {
+        "id": "el8",
+        "name": "JACKSON JS22-7 DINKY SATIN BLACK",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 28700
+    },
+    {
+        "id": "el9",
+        "name": "JACKSON JS11 DINKY OLYMPIC WHITE",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 18100
+    },
+    {
+        "id": "el10",
+        "name": "YAMAHA PACIFICA 012 WH",
+        "img": "img/catalog/20240_middle.jpg",
+        "price": 15990
+    }
+]
